@@ -1,0 +1,4 @@
+ADMIN001;Admin User;admin@hallsymphony.com;admin123;ACTIVE;STAFF;ADMIN;STAFF001;2024-01-01
+MANAGER001;Manager User;manager@hallsymphony.com;manager123;ACTIVE;STAFF;MANAGER;STAFF002;2024-01-01
+SCHED001;Scheduler User;scheduler@hallsymphony.com;scheduler123;ACTIVE;STAFF;SCHEDULER;STAFF003;2024-01-01
+CUST001;John Customer;john@email.com;password123;ACTIVE;CUSTOMER;0123456789;123 Main St;2024-01-01
